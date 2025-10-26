@@ -1,0 +1,71 @@
+# aprendendo a usar o .format
+print("caro usuário, bem vindo ao primeiro teste de conhecimentos desse pobre dev iniciante. Aqui a jamanta vai tentar desenvolver algo que seja mais 'extraordinario' aos conhecimento que ele tem. perdoe quaisquer erro ou qualquer coisa que comprometa sua experiencia.")
+nomeusuario= input('caro usuario antes de começarmos, preciso de alguns dados seus, ok? primeiro me diga seu nome: ')
+print(nomeusuario, "que lindo nome")
+
+# segundo dado
+idadeusuario= int(input("agora, me diga sua idade: "))
+print(idadeusuario, "ok, essa é sua idade e foi registrada com sucesso.")
+
+# terceiro dado
+enderecousuario= input('digite o nome da sua cidade: ')
+
+# mensagem geral
+mensagemusuario= "Olá {}, seja bem vindo ao diário de estudos do dev JOPA, sabemos tudo sobre você, como sua idade {} e local onde reside {}. Ah e pode ficar tranquilo, seus dados estão todos muito bem guardados e criptografados em nosso banco de dados"
+formato= mensagemusuario.format(nomeusuario, idadeusuario, enderecousuario)
+print(formato)
+
+# parte2 
+print("caro ", nomeusuario, "nessa fase será um compilado dos projetos já existentes, dito isso todos os programas desenvolvidos pela cabeça desse jovem dev irão rodar nesse código, enquanto ainda não aprendo a 'linkar' esses códigos e fazer com que eles rodem em abas diferentes. Desde já agradeço a sua atenção e compreensão")
+
+# calculadora
+
+operacao = int(input('qual operação quer fazer? (1) adição, (2) subtração, (3) divisão, (4)mutiplicação; (5)expressão '))
+
+if operacao == 1:
+    valor1=int (input('digite o valor 1 '))
+    valor2=int (input("digite o valor 2 "))
+    print(valor1+valor2)
+
+if  operacao ==2:
+    valor1=int (input('digite o valor 1 '))
+    valor2=int (input("digite o valor 2 "))
+    print(valor1-valor2)
+
+if operacao==3:
+    valor1=int (input('digite o valor 1 '))
+    valor2=int (input("digite o valor 2 "))
+    print(valor1/valor2)
+
+if operacao==4:
+    valor1=int (input('digite o valor 1 '))
+    valor2=int (input("digite o valor 2 "))
+    print(valor1*valor2)
+
+
+
+import sys
+if operacao==5:
+    # aqui usamos uma funçao chamada "eval", ela armazena uma expressão numerica fornecida pelo usuario 
+   expressao= input("digite sua expressão:   ")
+   resultado= eval(expressao)
+   print(resultado)
+sys.exit(operacao)
+
+
+
+
+
+
+
+
+
+
+
+    
+if operacao >= 6:
+    print("erro de operação")
+
+
+
+
